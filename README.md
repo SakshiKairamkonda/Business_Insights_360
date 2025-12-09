@@ -5,6 +5,9 @@ Power BI dashboard project showing Business insights with a demo video.
 **Business Insights 360** is a Power BI analytics project that provides a complete 360-degree view of organizational performance by integrating **Sales, Finance, Marketing, and Executive dashboards** into a single interactive solution.
 The project focuses on transforming raw business data into actionable insights to support **data-driven decision-making**.
 
+## Demo video
+https://youtu.be/b9x0125hOwg?si=uBrtDlvSyId0kHmr
+
 ## Dataset
 - Source: CSV business dataset (quarter-wise)
 - Includes sales, revenue, profit/loss, customer segments, delivery performance, regions, and product categories
